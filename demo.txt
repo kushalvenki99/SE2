@@ -1,1 +1,2 @@
 versoin control is the practice of managing the code
+git is a local repository
